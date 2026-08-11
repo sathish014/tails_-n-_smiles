@@ -2,6 +2,9 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import heroPetsImg from './assets/hero_pets.png';
 import qrCodeSvg from './assets/qr_code.svg';
+import ecommerceReal from './assets/ecommerce_real.png';
+import aiBotElf from './assets/ai_bot_elf.png';
+import serviceProviderReal from './assets/service_provider_real.png';
 import {
   Sparkles,
   Activity,
@@ -529,6 +532,8 @@ function App() {
               every pet, AI-powered <br />
               ecosystem
             </h1>
+
+          
  
             <p className="font-display font-bold text-xl md:text-2xl text-[#1D2A44]">
               From reactive care to proactive pet care
@@ -546,6 +551,66 @@ function App() {
               <p className="font-bold text-[#1D2A44]">
                 One system. Continuous intelligence. Better care for every pet.
               </p>
+            </div>
+
+
+              {/* PREMIUM ROUTING CARDS - REDESIGNED */}
+            <div className="grid grid-cols-3 gap-4 sm:gap-6 my-8 w-full max-w-[620px]">
+              
+              {/* Ecommerce Card */}
+              <motion.a 
+                href="https://ecommerce.tailsnsmiles.com/home"
+                whileHover={{ y: -8, scale: 1.03 }}
+                whileTap={{ scale: 0.97 }}
+                className="group flex flex-col rounded-[24px] sm:rounded-[32px] bg-white border border-[#1D2A44]/10 shadow-soft hover:shadow-[0_24px_40px_-12px_rgba(37,99,235,0.2)] transition-all duration-500 overflow-hidden cursor-pointer"
+              >
+                <div className="h-32 sm:h-40 w-full relative overflow-hidden">
+                  <img src={ecommerceReal} alt="Ecommerce" className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out" />
+                </div>
+                <div className="py-4 sm:py-5 px-5 sm:px-6 flex items-center justify-between bg-white relative z-20 border-t border-[#1D2A44]/5">
+                  <span className="font-display font-extrabold text-[12px] sm:text-[14px] text-[#1D2A44] group-hover:text-blue-600 transition-colors duration-300">Ecommerce</span>
+                  <div className="w-8 h-8 rounded-full bg-blue-50 flex shrink-0 items-center justify-center group-hover:bg-blue-600 text-blue-600 group-hover:text-white transition-all duration-300 transform group-hover:translate-x-1">
+                    <ArrowRight size={16} strokeWidth={2.5} />
+                  </div>
+                </div>
+              </motion.a>
+
+              {/* AI Bot Card */}
+              <motion.a 
+                href="https://ai.tailsnsmiles.com/petcaregpt"
+                whileHover={{ y: -8, scale: 1.03 }}
+                whileTap={{ scale: 0.97 }}
+                className="group flex flex-col rounded-[24px] sm:rounded-[32px] bg-white border border-[#1D2A44]/10 shadow-soft hover:shadow-[0_24px_40px_-12px_rgba(225,29,72,0.2)] transition-all duration-500 overflow-hidden cursor-pointer"
+              >
+                <div className="h-32 sm:h-40 w-full relative overflow-hidden bg-white flex items-center justify-center">
+                  <img src={aiBotElf} alt="AI Bot" className="h-full w-full object-contain mix-blend-multiply transform group-hover:scale-110 group-hover:-translate-y-2 transition-transform duration-500 ease-out" />
+                </div>
+                <div className="py-3 sm:py-4 px-5 sm:px-4 flex items-center justify-between bg-white relative z-20 border-t border-[#1D2A44]/5">
+                  <span className="font-display font-extrabold text-[12px] sm:text-[14px] text-[#1D2A44] group-hover:text-rose-600 transition-colors duration-300">AI Bot</span>
+                  <div className="w-8 h-8 rounded-full bg-rose-50 flex shrink-0 items-center justify-center group-hover:bg-rose-600 text-rose-600 group-hover:text-white transition-all duration-300 transform group-hover:translate-x-1">
+                    <ArrowRight size={16} strokeWidth={2.5} />
+                  </div>
+                </div>
+              </motion.a>
+
+              {/* Service Provider Card */}
+              <motion.a 
+                href="https://vendor.tailsnsmiles.com/"
+                whileHover={{ y: -8, scale: 1.03 }}
+                whileTap={{ scale: 0.97 }}
+                className="group flex flex-col rounded-[24px] sm:rounded-[32px] bg-white border border-[#1D2A44]/10 shadow-soft hover:shadow-[0_24px_40px_-12px_rgba(5,150,105,0.2)] transition-all duration-500 overflow-hidden cursor-pointer"
+              >
+                <div className="h-32 sm:h-40 w-full relative overflow-hidden">
+                  <img src={serviceProviderReal} alt="Service Provider" className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out" />
+                </div>
+                <div className="py-4 sm:py-5 px-5 sm:px-6 flex items-center justify-between bg-white relative z-20 border-t border-[#1D2A44]/5">
+                  <span className="font-display font-extrabold text-[12px] sm:text-[14px] text-[#1D2A44] group-hover:text-emerald-600 transition-colors duration-300">Service Provider</span>
+                  <div className="w-8 h-8 rounded-full bg-emerald-50 flex shrink-0 items-center justify-center group-hover:bg-emerald-600 text-emerald-600 group-hover:text-white transition-all duration-300 transform group-hover:translate-x-1">
+                    <ArrowRight size={16} strokeWidth={2.5} />
+                  </div>
+                </div>
+              </motion.a>
+
             </div>
 
             {/* CTA Button */}
